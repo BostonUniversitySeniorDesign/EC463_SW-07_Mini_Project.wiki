@@ -9,5 +9,5 @@ FDC REST API allows both GET and POST method. The API returns a JSON file with a
 * /food let you search one single food by providing the FDC ID of the food (only support GET method);
 * /foods let you search multiple foods by using FDC IDs (support both GET and POST);
 * /foods/list let you retrieve list of foods (no inputs, support both GET and POST);
-* /foods/search let you search for a specific food. This endpoint lets you pass product name, FDC ID, GTIN/UPC number, etc. (support both GET and POSt)
+* /foods/search let you search for a specific food. This endpoint lets you pass product name, FDC ID, GTIN/UPC number, etc. (support both GET and POST)
 ### Example:
